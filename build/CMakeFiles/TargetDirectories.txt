@@ -1,0 +1,3 @@
+/home/ystal/FTXUI/build/CMakeFiles/Master.dir
+/home/ystal/FTXUI/build/CMakeFiles/edit_cache.dir
+/home/ystal/FTXUI/build/CMakeFiles/rebuild_cache.dir

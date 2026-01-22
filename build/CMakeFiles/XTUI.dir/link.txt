@@ -1,0 +1,1 @@
+/usr/bin/c++ -Wl,--dependency-file=CMakeFiles/XTUI.dir/link.d CMakeFiles/XTUI.dir/main.cpp.o CMakeFiles/XTUI.dir/src/TUI.cpp.o -o XTUI  /usr/lib/libftxui-dom.a /usr/lib/libftxui-screen.a /usr/lib/libftxui-component.a /usr/lib/libsqlite3.so /usr/lib/libftxui-dom.a /usr/lib/libftxui-screen.a
