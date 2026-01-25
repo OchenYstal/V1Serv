@@ -98,16 +98,29 @@ Response CLService::HandleStatUser()
 
     return {ResponseStatus::Data, acc.result};
 }
-
-
-
-
+Response CLService::HandlePing()
+{
+  resp.status= ResponseStatus::Ok;
+  resp.message = "Live";
+  return resp;
+}
 Response CLService::handle(const Command& cmd)
 {
     if(cmd.name == "ADD_USER")
     {
       return HandleAddUser(cmd);
     }
+    if(cmd.type == CommandType::DelUser)
+    {
+      return HandleDelUser(cmd);
+    }
+    if(cmd.type == CommandType::StatUsers)
+    {
+      return HandleStatUser();
+    }
+    if(cmd.name == "PING")
+    {
+      return HandlePing();
+    }
     return {resp.status = ResponseStatus::Error, resp.message = "Error handle"};
 }
-

@@ -12,8 +12,7 @@ class CLService
     Response HandleAddUser(const Command& cmd);
     Response HandleDelUser(const Command& cmd);
     Response HandleStatUser();
-    private:
-    
+    Response HandlePing();
     private:
     Response resp;
 };

@@ -1,5 +1,7 @@
 #pragma once
 
+#include "ClientService.hpp"
+#include "Protocol.hpp"
 #include <sys/socket.h>
 #include <netinet/in.h>
 #include <netinet/tcp.h>
@@ -8,12 +10,16 @@
 class Server
 {
     private:
+    char buffer[1024];
     sockaddr_in addr;
     int server;
     int client;
-    std::string* buffer;
+    ResponseParser parse;
+    CLService clientService;
+    
 
     public:
     Server();
+    Response SendCommand(const std::string& cmd);
     void Start();
 };
