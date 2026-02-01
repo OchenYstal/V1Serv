@@ -823,9 +823,13 @@ CMakeFiles/Master.dir/src/ClientService.cpp.o: /home/ystal/FTXUI/src/ClientServi
   /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/include/stddef.h
 
 CMakeFiles/Master.dir/src/Master.cpp.o: /home/ystal/FTXUI/src/Master.cpp \
+  /home/ystal/FTXUI/src/BaseData.hpp \
+  /home/ystal/FTXUI/src/ClientService.hpp \
   /home/ystal/FTXUI/src/Master.hpp \
   /home/ystal/FTXUI/src/Protocol.hpp \
+  /home/ystal/FTXUI/src/Response.hpp \
   /usr/include/alloca.h \
+  /usr/include/arpa/inet.h \
   /usr/include/asm-generic/bitsperlong.h \
   /usr/include/asm-generic/errno-base.h \
   /usr/include/asm-generic/errno.h \
@@ -843,16 +847,21 @@ CMakeFiles/Master.dir/src/Master.cpp.o: /home/ystal/FTXUI/src/Master.cpp \
   /usr/include/asm/types.h \
   /usr/include/bits/atomic_wide_counter.h \
   /usr/include/bits/byteswap.h \
+  /usr/include/bits/confname.h \
   /usr/include/bits/cpu-set.h \
   /usr/include/bits/endian.h \
   /usr/include/bits/endianness.h \
+  /usr/include/bits/environments.h \
   /usr/include/bits/errno.h \
   /usr/include/bits/floatn-common.h \
   /usr/include/bits/floatn.h \
+  /usr/include/bits/getopt_core.h \
+  /usr/include/bits/getopt_posix.h \
   /usr/include/bits/in.h \
   /usr/include/bits/libc-header-start.h \
   /usr/include/bits/locale.h \
   /usr/include/bits/long-double.h \
+  /usr/include/bits/posix_opt.h \
   /usr/include/bits/pthread_stack_min-dynamic.h \
   /usr/include/bits/pthreadtypes-arch.h \
   /usr/include/bits/pthreadtypes.h \
@@ -903,6 +912,7 @@ CMakeFiles/Master.dir/src/Master.cpp.o: /home/ystal/FTXUI/src/Master.cpp \
   /usr/include/bits/types/wint_t.h \
   /usr/include/bits/typesizes.h \
   /usr/include/bits/uintn-identity.h \
+  /usr/include/bits/unistd_ext.h \
   /usr/include/bits/waitflags.h \
   /usr/include/bits/waitstatus.h \
   /usr/include/bits/wchar.h \
@@ -960,6 +970,7 @@ CMakeFiles/Master.dir/src/Master.cpp.o: /home/ystal/FTXUI/src/Master.cpp \
   /usr/include/c++/15.2.1/bits/ranges_util.h \
   /usr/include/c++/15.2.1/bits/refwrap.h \
   /usr/include/c++/15.2.1/bits/requires_hosted.h \
+  /usr/include/c++/15.2.1/bits/sstream.tcc \
   /usr/include/c++/15.2.1/bits/std_abs.h \
   /usr/include/c++/15.2.1/bits/stl_algobase.h \
   /usr/include/c++/15.2.1/bits/stl_construct.h \
@@ -1005,6 +1016,7 @@ CMakeFiles/Master.dir/src/Master.cpp.o: /home/ystal/FTXUI/src/Master.cpp \
   /usr/include/c++/15.2.1/numbers \
   /usr/include/c++/15.2.1/ostream \
   /usr/include/c++/15.2.1/pstl/pstl_config.h \
+  /usr/include/c++/15.2.1/sstream \
   /usr/include/c++/15.2.1/stdexcept \
   /usr/include/c++/15.2.1/streambuf \
   /usr/include/c++/15.2.1/string \
@@ -1032,6 +1044,7 @@ CMakeFiles/Master.dir/src/Master.cpp.o: /home/ystal/FTXUI/src/Master.cpp \
   /usr/include/features.h \
   /usr/include/gnu/stubs-64.h \
   /usr/include/gnu/stubs.h \
+  /usr/include/linux/close_range.h \
   /usr/include/linux/errno.h \
   /usr/include/linux/posix_types.h \
   /usr/include/linux/sched/types.h \
@@ -1042,6 +1055,7 @@ CMakeFiles/Master.dir/src/Master.cpp.o: /home/ystal/FTXUI/src/Master.cpp \
   /usr/include/netinet/tcp.h \
   /usr/include/pthread.h \
   /usr/include/sched.h \
+  /usr/include/sqlite3.h \
   /usr/include/stdc-predef.h \
   /usr/include/stdint.h \
   /usr/include/stdio.h \
@@ -1052,6 +1066,7 @@ CMakeFiles/Master.dir/src/Master.cpp.o: /home/ystal/FTXUI/src/Master.cpp \
   /usr/include/sys/socket.h \
   /usr/include/sys/types.h \
   /usr/include/time.h \
+  /usr/include/unistd.h \
   /usr/include/wchar.h \
   /usr/include/wctype.h \
   /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/include/stdarg.h \
@@ -1060,6 +1075,7 @@ CMakeFiles/Master.dir/src/Master.cpp.o: /home/ystal/FTXUI/src/Master.cpp \
 
 CMakeFiles/Master.dir/src/Parse.cpp.o: /home/ystal/FTXUI/src/Parse.cpp \
   /home/ystal/FTXUI/src/Protocol.hpp \
+  /home/ystal/FTXUI/src/Response.hpp \
   /usr/include/alloca.h \
   /usr/include/asm-generic/bitsperlong.h \
   /usr/include/asm-generic/errno-base.h \
@@ -1906,6 +1922,8 @@ CMakeFiles/Master.dir/src/BseData.cpp.o:
 /home/ystal/FTXUI/src/Response.cpp:
 
 /home/ystal/FTXUI/src/Parse.cpp:
+
+/usr/include/arpa/inet.h:
 
 /home/ystal/FTXUI/src/BseData.cpp:
 

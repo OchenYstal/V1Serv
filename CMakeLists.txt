@@ -1,8 +1,8 @@
 cmake_minimum_required(VERSION 3.16)
 set(CMAKE_CXX_STANDARD 20)
-project(Master)
+project(main)
 
-add_executable(Master main.cpp
+add_executable(main main.cpp
                src/TUI.cpp
                src/BseData.cpp
                src/Master.cpp
@@ -14,7 +14,7 @@ add_executable(Master main.cpp
 
 find_package(ftxui REQUIRED)
 find_package(SQLite3 REQUIRED)
-target_link_libraries(Master
+target_link_libraries(main
                       PRIVATE
                       ftxui::dom
                       ftxui::screen

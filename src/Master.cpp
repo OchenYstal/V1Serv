@@ -15,26 +15,23 @@ Server::Server()
     addr.sin_family = AF_INET;
     addr.sin_port = htons(9571);
     addr.sin_addr.s_addr = inet_addr("127.0.0.1");
+    
+}
+void Server::Start()
+{
     int ConnnectToMaster = connect(server, (struct sockaddr*)&addr, sizeof(addr));
     if(ConnnectToMaster == -1)
     {
         perror("connect");
         exit(1);
     }
-}
-void Server::Start()
-{
     Response resp = SendCommand("PING\n");
     if (resp.status != ResponseStatus::Ok) {
         std::cerr << "Status Not OK: " << resp.message << std::endl;
         exit(1);
     }
-    else
-    {
-        std::cout << "Status OK: " << resp.message << std::endl;
-    }
-    SendCommand("ADD_USER uuid=abc limit=10");
-    SendCommand("STAT_USERS");
+    
+    SendCommand("ADD_USER uuid=abc limit=50\n");
 }
 Response Server::SendCommand(const std::string& cmd) {
     std::cout << ">> " << cmd << std::endl;

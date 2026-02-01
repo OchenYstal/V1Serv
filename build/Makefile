@@ -117,24 +117,24 @@ depend:
 .PHONY : depend
 
 #=============================================================================
-# Target rules for targets named Master
+# Target rules for targets named main
 
 # Build rule for target.
-Master: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 Master
-.PHONY : Master
+main: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 main
+.PHONY : main
 
 # fast build rule for target.
-Master/fast:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Master.dir/build.make CMakeFiles/Master.dir/build
-.PHONY : Master/fast
+main/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/main.dir/build.make CMakeFiles/main.dir/build
+.PHONY : main/fast
 
 main.o: main.cpp.o
 .PHONY : main.o
 
 # target to build an object file
 main.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Master.dir/build.make CMakeFiles/Master.dir/main.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/main.dir/build.make CMakeFiles/main.dir/main.cpp.o
 .PHONY : main.cpp.o
 
 main.i: main.cpp.i
@@ -142,7 +142,7 @@ main.i: main.cpp.i
 
 # target to preprocess a source file
 main.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Master.dir/build.make CMakeFiles/Master.dir/main.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/main.dir/build.make CMakeFiles/main.dir/main.cpp.i
 .PHONY : main.cpp.i
 
 main.s: main.cpp.s
@@ -150,7 +150,7 @@ main.s: main.cpp.s
 
 # target to generate assembly for a file
 main.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Master.dir/build.make CMakeFiles/Master.dir/main.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/main.dir/build.make CMakeFiles/main.dir/main.cpp.s
 .PHONY : main.cpp.s
 
 src/BseData.o: src/BseData.cpp.o
@@ -158,7 +158,7 @@ src/BseData.o: src/BseData.cpp.o
 
 # target to build an object file
 src/BseData.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Master.dir/build.make CMakeFiles/Master.dir/src/BseData.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/main.dir/build.make CMakeFiles/main.dir/src/BseData.cpp.o
 .PHONY : src/BseData.cpp.o
 
 src/BseData.i: src/BseData.cpp.i
@@ -166,7 +166,7 @@ src/BseData.i: src/BseData.cpp.i
 
 # target to preprocess a source file
 src/BseData.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Master.dir/build.make CMakeFiles/Master.dir/src/BseData.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/main.dir/build.make CMakeFiles/main.dir/src/BseData.cpp.i
 .PHONY : src/BseData.cpp.i
 
 src/BseData.s: src/BseData.cpp.s
@@ -174,7 +174,7 @@ src/BseData.s: src/BseData.cpp.s
 
 # target to generate assembly for a file
 src/BseData.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Master.dir/build.make CMakeFiles/Master.dir/src/BseData.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/main.dir/build.make CMakeFiles/main.dir/src/BseData.cpp.s
 .PHONY : src/BseData.cpp.s
 
 src/ClientService.o: src/ClientService.cpp.o
@@ -182,7 +182,7 @@ src/ClientService.o: src/ClientService.cpp.o
 
 # target to build an object file
 src/ClientService.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Master.dir/build.make CMakeFiles/Master.dir/src/ClientService.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/main.dir/build.make CMakeFiles/main.dir/src/ClientService.cpp.o
 .PHONY : src/ClientService.cpp.o
 
 src/ClientService.i: src/ClientService.cpp.i
@@ -190,7 +190,7 @@ src/ClientService.i: src/ClientService.cpp.i
 
 # target to preprocess a source file
 src/ClientService.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Master.dir/build.make CMakeFiles/Master.dir/src/ClientService.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/main.dir/build.make CMakeFiles/main.dir/src/ClientService.cpp.i
 .PHONY : src/ClientService.cpp.i
 
 src/ClientService.s: src/ClientService.cpp.s
@@ -198,7 +198,7 @@ src/ClientService.s: src/ClientService.cpp.s
 
 # target to generate assembly for a file
 src/ClientService.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Master.dir/build.make CMakeFiles/Master.dir/src/ClientService.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/main.dir/build.make CMakeFiles/main.dir/src/ClientService.cpp.s
 .PHONY : src/ClientService.cpp.s
 
 src/Master.o: src/Master.cpp.o
@@ -206,7 +206,7 @@ src/Master.o: src/Master.cpp.o
 
 # target to build an object file
 src/Master.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Master.dir/build.make CMakeFiles/Master.dir/src/Master.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/main.dir/build.make CMakeFiles/main.dir/src/Master.cpp.o
 .PHONY : src/Master.cpp.o
 
 src/Master.i: src/Master.cpp.i
@@ -214,7 +214,7 @@ src/Master.i: src/Master.cpp.i
 
 # target to preprocess a source file
 src/Master.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Master.dir/build.make CMakeFiles/Master.dir/src/Master.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/main.dir/build.make CMakeFiles/main.dir/src/Master.cpp.i
 .PHONY : src/Master.cpp.i
 
 src/Master.s: src/Master.cpp.s
@@ -222,7 +222,7 @@ src/Master.s: src/Master.cpp.s
 
 # target to generate assembly for a file
 src/Master.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Master.dir/build.make CMakeFiles/Master.dir/src/Master.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/main.dir/build.make CMakeFiles/main.dir/src/Master.cpp.s
 .PHONY : src/Master.cpp.s
 
 src/Parse.o: src/Parse.cpp.o
@@ -230,7 +230,7 @@ src/Parse.o: src/Parse.cpp.o
 
 # target to build an object file
 src/Parse.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Master.dir/build.make CMakeFiles/Master.dir/src/Parse.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/main.dir/build.make CMakeFiles/main.dir/src/Parse.cpp.o
 .PHONY : src/Parse.cpp.o
 
 src/Parse.i: src/Parse.cpp.i
@@ -238,7 +238,7 @@ src/Parse.i: src/Parse.cpp.i
 
 # target to preprocess a source file
 src/Parse.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Master.dir/build.make CMakeFiles/Master.dir/src/Parse.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/main.dir/build.make CMakeFiles/main.dir/src/Parse.cpp.i
 .PHONY : src/Parse.cpp.i
 
 src/Parse.s: src/Parse.cpp.s
@@ -246,7 +246,7 @@ src/Parse.s: src/Parse.cpp.s
 
 # target to generate assembly for a file
 src/Parse.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Master.dir/build.make CMakeFiles/Master.dir/src/Parse.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/main.dir/build.make CMakeFiles/main.dir/src/Parse.cpp.s
 .PHONY : src/Parse.cpp.s
 
 src/Response.o: src/Response.cpp.o
@@ -254,7 +254,7 @@ src/Response.o: src/Response.cpp.o
 
 # target to build an object file
 src/Response.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Master.dir/build.make CMakeFiles/Master.dir/src/Response.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/main.dir/build.make CMakeFiles/main.dir/src/Response.cpp.o
 .PHONY : src/Response.cpp.o
 
 src/Response.i: src/Response.cpp.i
@@ -262,7 +262,7 @@ src/Response.i: src/Response.cpp.i
 
 # target to preprocess a source file
 src/Response.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Master.dir/build.make CMakeFiles/Master.dir/src/Response.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/main.dir/build.make CMakeFiles/main.dir/src/Response.cpp.i
 .PHONY : src/Response.cpp.i
 
 src/Response.s: src/Response.cpp.s
@@ -270,7 +270,7 @@ src/Response.s: src/Response.cpp.s
 
 # target to generate assembly for a file
 src/Response.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Master.dir/build.make CMakeFiles/Master.dir/src/Response.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/main.dir/build.make CMakeFiles/main.dir/src/Response.cpp.s
 .PHONY : src/Response.cpp.s
 
 src/TUI.o: src/TUI.cpp.o
@@ -278,7 +278,7 @@ src/TUI.o: src/TUI.cpp.o
 
 # target to build an object file
 src/TUI.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Master.dir/build.make CMakeFiles/Master.dir/src/TUI.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/main.dir/build.make CMakeFiles/main.dir/src/TUI.cpp.o
 .PHONY : src/TUI.cpp.o
 
 src/TUI.i: src/TUI.cpp.i
@@ -286,7 +286,7 @@ src/TUI.i: src/TUI.cpp.i
 
 # target to preprocess a source file
 src/TUI.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Master.dir/build.make CMakeFiles/Master.dir/src/TUI.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/main.dir/build.make CMakeFiles/main.dir/src/TUI.cpp.i
 .PHONY : src/TUI.cpp.i
 
 src/TUI.s: src/TUI.cpp.s
@@ -294,7 +294,7 @@ src/TUI.s: src/TUI.cpp.s
 
 # target to generate assembly for a file
 src/TUI.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Master.dir/build.make CMakeFiles/Master.dir/src/TUI.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/main.dir/build.make CMakeFiles/main.dir/src/TUI.cpp.s
 .PHONY : src/TUI.cpp.s
 
 # Help Target
@@ -305,7 +305,7 @@ help:
 	@echo "... depend"
 	@echo "... edit_cache"
 	@echo "... rebuild_cache"
-	@echo "... Master"
+	@echo "... main"
 	@echo "... main.o"
 	@echo "... main.i"
 	@echo "... main.s"
